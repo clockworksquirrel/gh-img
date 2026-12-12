@@ -1,0 +1,7 @@
+config.json
+__pycache__/
+*.pyc
+*.pyo
+*.log
+test-logs/
+.test-logs/
